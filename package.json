@@ -1,0 +1,38 @@
+{
+  "name": "react-matrix-rain-bg",
+  "version": "1.0.0",
+  "description": "A customizable Matrix-style digital rain background component for React applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "matrix",
+    "background",
+    "animation",
+    "canvas",
+    "digital-rain",
+    "cyberpunk",
+    "terminal"
+  ],
+  "author": "Terminal Blank",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TerminalBlank/react-matrix-rain-bg"
+  },
+  "bugs": {
+    "url": "https://github.com/TerminalBlank/react-matrix-rain-bg/issues"
+  },
+  "homepage": "https://github.com/TerminalBlank/react-matrix-rain-bg#readme"
+}
